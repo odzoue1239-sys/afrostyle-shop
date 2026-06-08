@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections - AFROSTYLE SHOP</title>
+    <!-- Lien vers la feuille de style CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Police Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+        <div class="container">
+            <!-- Logo du site -->
+            <div class="logo">
+                <a href="index.html">AFROSTYLE</a>
+            </div>
+            
+            <!-- Menu de navigation -->
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="collections.html" class="active">Collections</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                   <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Bouton menu mobile -->
+            <button class="menu-toggle" onclick="toggleMenu()">
+                ☰
+            </button>
+        </div>
+    </header>
+
+    <!-- ========== EN-TÊTE DE PAGE ========== -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nos Collections</h1>
+            <p>Découvrez nos différentes collections de vêtements et accessoires africains.</p>
+        </div>
+    </section>
+
+    <!-- ========== COLLECTION HOMME ========== -->
+    <section class="collection-detail">
+        <div class="container">
+            <h2>Collection Homme</h2>
+            <p>Des vêtements élégants pour l'homme moderne qui souhaite affirmer son style avec des pièces uniques inspirées de la mode africaine.</p>
+            
+            <!-- Grille produits de la collection -->
+            <div class="products-grid">
+                <!-- Produit 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/Chemise Wax Traditionnelle.jpg" alt="Chemise Wax Traditionnelle">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chemise Wax Traditionnelle</h3>
+                        <p class="product-price">35.000 FCFA</p>
+                    </div>
+                </article>
+
+                <!-- Produit 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/boubou MODERNE 2.jpg" alt="Boubou Moderne">
+                    </div>
+                    <div class="product-info">
+                        <h3>Boubou Moderne</h3>
+                        <p class="product-price">95.000 FCFA</p>
+                    </div>
+                </article>
+
+                <!-- Produit 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/pantalon ankara.jpg" alt="Pantalon Ankara">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pantalon Ankara</h3>
+                        <p class="product-price">10.000 FCFA </p>
+                    </div>
+                </article>
+
+                <!-- Produit 4 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/veste kente.jpg" alt="Veste Kente">
+                    </div>
+                    <div class="product-info">
+                        <h3>Veste Kente</h3>
+                        <p class="product-price">43.000 FCFA</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== COLLECTION FEMME ========== -->
+    <section class="collection-detail">
+        <div class="container">
+            <h2>Collection Femme</h2>
+            <p>Des créations féminines alliant tradition africaine et modernité pour sublimer votre beauté naturelle.</p>
+            
+            <!-- Grille produits de la collection -->
+            <div class="products-grid">
+                <!-- Produit 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/Robe Longue Wax.jpg" alt="Robe Longue Wax">
+                    </div>
+                    <div class="product-info">
+                        <h3>Robe Longue Wax</h3>
+                        <p class="product-price">56.000 FCFA</p>
+                    </div>
+                </article>
+
+                <!-- Produit 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/Jupe Midi Ankara.jpg" alt="Jupe Midi Ankara">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jupe Midi Ankara</h3>
+                        <p class="product-price">17.500 FCFA </p>
+                    </div>
+                </article>
+
+                <!-- Produit 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/Top Crop Bogolan.jpg" alt="Top Crop Bogolan">
+                    </div>
+                    <div class="product-info">
+                        <h3>Top Crop Bogolan</h3>
+                        <p class="product-price">8.000 FCFA</p>
+                    </div>
+                </article>
+
+                <!-- Produit 4 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/Ensemble Tailleur femme.jpg" alt="Ensemble Tailleur">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ensemble Tailleur</h3>
+                        <p class="product-price">120.000 FCFA</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== COLLECTION ACCESSOIRES ========== -->
+    <section class="collection-detail">
+        <div class="container">
+            <h2>Accessoires</h2>
+            <p>Complétez votre tenue avec nos accessoires uniques : bijoux artisanaux, sacs et autres pièces originales.</p>
+            
+            <!-- Grille produits de la collection -->
+            <div class="products-grid">
+                <!-- Produit 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/Collier Perles.jpg" alt="Collier Perles">
+                    </div>
+                    <div class="product-info">
+                        <h3>Collier Perles</h3>
+                        <p class="product-price">25.000 FCFA </p>
+                    </div>
+                </article>
+
+                <!-- Produit 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/Sac Bandoulière Wax.jpg" alt="Sac Bandoulière Wax">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sac Bandoulière Wax</h3>
+                        <p class="product-price">13.000 FCFA</p>
+                    </div>
+                </article>
+
+                <!-- Produit 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/Bracelet Cuir.jpg" alt="Bracelet Cuir">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bracelet Cuir</h3>
+                        <p class="product-price">1.950FCFA</p>
+                    </div>
+                </article>
+
+                <!-- Produit 4 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/Turban Traditionnel.jpg" alt="Turban Traditionnel">
+                    </div>
+                    <div class="product-info">
+                        <h3>Turban Traditionnel</h3>
+                        <p class="product-price">19.000 FCFA</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Colonne 1 : Logo et description -->
+                <div class="footer-section">
+                    <h3 class="footer-logo">AFROSTYLE</h3>
+                    <p>Votre boutique de mode africaine moderne depuis 2020.</p>
+                </div>
+
+                <!-- Colonne 2 : Liens rapides -->
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3 : Contact -->
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📍  Niary Taly, RUE-BIS 24</p>
+                    <p>📞 +221 76 415 44 36</p>
+                    <p>✉️ odzoue1239@gmail.com</p>
+                </div>
+
+                <!-- Colonne 4 : Horaires -->
+                <div class="footer-section">
+                    <h4>Horaires</h4>
+                    <p>Lundi - Samedi : 10h - 19h</p>
+                    <p>Dimanche : Fermé</p>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2024 AFROSTYLE SHOP - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+   
+</body>
+</html>

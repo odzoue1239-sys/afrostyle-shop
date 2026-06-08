@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFROSTYLE SHOP - Mode Africaine Moderne</title>
+    <!-- Lien vers la feuille de style CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Police Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+        <div class="container">
+            <!-- Logo du site -->
+            <div class="logo">
+                <a href="index.html">AFROSTYLE</a>
+            </div>
+            
+            <!-- Menu de navigation -->
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="collections.html">Collections</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                 </ul>
+            </nav>
+
+            <!-- Bouton menu mobile -->
+            <button class="menu-toggle" onclick="toggleMenu()">
+                ☰
+            </button>
+        </div>
+    </header>
+
+    <!-- ========== SECTION HERO (Bannière principale) ========== -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Mode Africaine Moderne</h1>
+            <p>Découvrez notre collection unique de vêtements inspirés des traditions africaines avec une touche contemporaine.</p>
+            <a href="collections.html" class="btn btn-primary">Voir les Collections</a>
+        </div>
+    </section>
+
+    <!-- ========== SECTION À PROPOS (courte intro) ========== -->
+    <section class="section about-intro">
+        <div class="container">
+            <h2 class="section-title">Bienvenue chez AFROSTYLE</h2>
+            <p class="section-text">
+                AFROSTYLE SHOP est une boutique de mode africaine moderne située au cœur de la ville. 
+                Nous proposons des vêtements uniques qui célèbrent la richesse des cultures africaines 
+                tout en adoptant les tendances contemporaines. Chaque pièce est soigneusement sélectionnée 
+                pour vous offrir qualité et élégance.
+            </p>
+        </div>
+    </section>
+
+    <!-- ========== SECTION COLLECTIONS POPULAIRES ========== -->
+    <section class="section collections-preview">
+        <div class="container">
+            <h2 class="section-title">Nos Collections</h2>
+            
+            <!-- Grille des collections -->
+            <div class="collections-grid">
+                <!-- Collection 1 -->
+                <article class="collection-card">
+                    <div class="card-image">
+                        <img src="images/collection-homme.jpg" alt="Collection Homme">
+                    </div>
+                    <div class="card-content">
+                        <h3>Collection Homme</h3>
+                        <p>Chemises, pantalons et ensembles pour homme.</p>
+                        <a href="collections.html" class="btn btn-secondary">Découvrir</a>
+                    </div>
+                </article>
+
+                <!-- Collection 2 -->
+                <article class="collection-card">
+                    <div class="card-image">
+                        <img src="images/collection-femme.jpg" alt="Collection Femme">
+                    </div>
+                    <div class="card-content">
+                        <h3>Collection Femme</h3>
+                        <p>Robes, jupes et tenues élégantes pour femme.</p>
+                        <a href="collections.html" class="btn btn-secondary">Découvrir</a>
+                    </div>
+                </article>
+
+                <!-- Collection 3 -->
+                <article class="collection-card">
+                    <div class="card-image">
+                        <img src="images/collection-accessoires.jpg" alt="Accessoires">
+                    </div>
+                    <div class="card-content">
+                        <h3>Accessoires</h3>
+                        <p>Bijoux, sacs et accessoires de mode.</p>
+                        <a href="collections.html" class="btn btn-secondary">Découvrir</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION PRODUITS VEDETTES ========== -->
+    <section class="section featured-products">
+        <div class="container">
+            <h2 class="section-title">Produits Vedettes</h2>
+            
+            <!-- Grille des produits -->
+            <div class="products-grid">
+                <!-- Produit 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/produit-1.jpg" alt="Chemise Wax Bleu">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chemise Wax Bleu</h3>
+                        <p class="product-price">45.000 FCFA</p>
+                    </div>
+                </article>
+
+                <!-- Produit 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/produit-2.jpg" alt="Robe Ankara">
+                    </div>
+                    <div class="product-info">
+                        <h3>Robe Ankara</h3>
+                        <p class="product-price">27.000 FCFA</p>
+                    </div>
+                </article>
+
+                <!-- Produit 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/produit-3.jpg" alt="Ensemble Kente">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ensemble Kente</h3>
+                        <p class="product-price">120.000 FCFA</p>
+                    </div>
+                </article>
+
+                <!-- Produit 4 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="images/produit-4.jpg" alt="Sac Bogolan">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sac Bogolan</h3>
+                        <p class="product-price">13.000 FCFA</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="text-center">
+                <a href="produits.html" class="btn btn-primary">Voir tous les produits</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION VALEURS ========== -->
+    <section class="section values">
+        <div class="container">
+            <h2 class="section-title">Nos Valeurs</h2>
+            
+            <div class="values-grid">
+                <!-- Valeur 1 -->
+                <div class="value-item">
+                    <div class="value-icon">🌍</div>
+                    <h3>Authenticité</h3>
+                    <p>Des tissus authentiques venus d'Afrique.</p>
+                </div>
+
+                <!-- Valeur 2 -->
+                <div class="value-item">
+                    <div class="value-icon">✨</div>
+                    <h3>Qualité</h3>
+                    <p>Des finitions soignées et durables.</p>
+                </div>
+
+                <!-- Valeur 3 -->
+                <div class="value-item">
+                    <div class="value-icon">🤝</div>
+                    <h3>Équité</h3>
+                    <p>Un commerce respectueux des artisans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Colonne 1 : Logo et description -->
+                <div class="footer-section">
+                    <h3 class="footer-logo">AFROSTYLE</h3>
+                    <p>Votre boutique de mode africaine moderne depuis 2020.</p>
+                </div>
+
+                <!-- Colonne 2 : Liens rapides -->
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3 : Contact -->
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📍  Niary Taly, RUE-BIS 24</p>
+                    <p>📞 +221 76 415 44 36</p>
+                    <p>✉️ odzoue1239@gmail.com</p>
+                </div>
+
+                <!-- Colonne 4 : Horaires -->
+                <div class="footer-section">
+                    <h4>Horaires</h4>
+                    <p>Lundi - Samedi : 10h - 19h</p>
+                    <p>Dimanche : Fermé</p>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2024 AFROSTYLE SHOP - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
